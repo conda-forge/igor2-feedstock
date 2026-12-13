@@ -1,5 +1,5 @@
 {% set name = "igor2" %}
-{% set version = "0.5.16" %}
+{% set version = "0.5.17" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 1937912aded49387f2a932004156324952ce8864bee377e70b6fce00e3598b0e
+  sha256: 507bdfbd3069cc9ce8c2182b4f6db15edfc758633d10f85eeafe84a6012df3d0
 
 build:
   entry_points:
